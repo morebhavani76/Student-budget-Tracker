@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Budget Tracker PRO</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>💰 Student Budget Tracker PRO</h1>
+
+    <!-- Budget Section -->
+    <div class="budget-box">
+        <input type="number" id="budgetInput" placeholder="Set Monthly Budget">
+        <button onclick="setBudget()">Set Budget</button>
+        <h3>Budget: ₹ <span id="budgetDisplay">0</span></h3>
+    </div>
+
+    <!-- Transaction Form -->
+    <div class="form-box">
+        <input type="text" id="desc" placeholder="Description">
+        <input type="number" id="amount" placeholder="Amount">
+
+        <select id="type">
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+
+        <select id="category">
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Study">Study</option>
+        </select>
+
+        <button onclick="addTransaction()">Add</button>
+    </div>
+
+    <h2>Balance: ₹ <span id="balance">0</span></h2>
+
+    <!-- Transaction List -->
+    <div id="transactionList"></div>
+
+    <!-- Chart -->
+    <h2>📊 Expense Distribution</h2>
+    <canvas id="expenseChart"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
